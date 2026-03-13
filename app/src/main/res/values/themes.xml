@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TextToSpeechConverter" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#1F6FEB</item>
+        <item name="colorPrimaryDark">#0A0E1A</item>
+        <item name="colorAccent">#1F6FEB</item>
+        <item name="android:windowBackground">#0A0E1A</item>
+        <item name="android:statusBarColor">#0A0E1A</item>
+        <item name="android:navigationBarColor">#0A0E1A</item>
+    </style>
+
+    <style name="Theme.TextToSpeechConverter.Splash" parent="Theme.TextToSpeechConverter">
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>
